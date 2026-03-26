@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.4
+pymongo==4.10.1
+python-dotenv==1.0.1
+pytesseract==0.3.13
+Pillow==11.0.0
+httpx==0.28.1
+openai==1.58.1
